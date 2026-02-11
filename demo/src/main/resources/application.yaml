@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: demo
+
+liteflow:
+  #规则文件路径
+  rule-source: flow/*.xml
+  #-----------------以下非必须-----------------
+  #liteflow是否开启，默认为true
+  enable: true
+  global-thread-pool-executor-class: com.yomahub.liteflow.thread.LiteFlowDefaultGlobalExecutorBuilder
+  #全局异步节点线程池大小，默认为64
+  global-thread-pool-size: 64
+  #全局异步节点线程池队列大小，默认为512
+  global-thread-pool-queue-size: 51
+
+
