@@ -20,13 +20,18 @@ class DemoApplicationTests {
         System.out.println("hello = " + hello);
     }
     @Test
-    void test1() {
-        String testFlow1 = liteFlowController.testFlow1();
-        System.out.println("testFlow1 = " + testFlow1);
+    void demoFlow() {
+        String demoFlow = liteFlowController.demoFlow();
+        System.out.println("demoFlow = " + demoFlow);
     }
     @Test
-    void test2() {
-        String testFlow1 = liteFlowController.testFlow();
-        System.out.println("testFlow1 = " + testFlow1);
+    void test() {
+        String testFlow = liteFlowController.testFlow();
+        System.out.println("testFlow = " + testFlow);
+    }
+    @Test
+    void test1() {
+        String testFlow = liteFlowController.testFlow1();
+        System.out.println("testFlow = " + testFlow);
     }
 }

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flow>
+    <chain name="demoFlow">
+        THEN(a, b, c);
+    </chain>
+
+    <chain name="test">
+        THEN(
+            Test0,
+            ITERATOR(Test2).parallel(true).DO(
+                THEN(
+                    Test1,
+                    ITERATOR(Test3).parallel(true).DO(
+                        THEN(Test4)
+                    )
+                )
+
+            )
+        )
+    </chain>
+    <chain name="test1">
+        THEN(
+            Test0,
+            ITERATOR(Test2).parallel(true).DO(
+                THEN(
+                    Test1,
+                    ITERATOR(Test3).parallel(true).DO(
+                        IF(TestIf5,THEN(Test4,b)).ELSE(b)
+                    )
+                )
+
+            )
+        )
+    </chain>
+</flow>

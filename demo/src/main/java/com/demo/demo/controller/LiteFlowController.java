@@ -15,13 +15,17 @@ public class LiteFlowController {
     @Autowired
     private FlowExecutor flowExecutor;
 
-    @GetMapping("/flow/test")
-    public String testFlow() {
+    @GetMapping("/flow/demoFlow")
+    public String demoFlow() {
         LiteflowResponse liteflowResponse = flowExecutor.execute2Resp("demoFlow", "ctx");
         return liteflowResponse.toString();
     }
+    @GetMapping("/flow/test")
+    public String testFlow() {
+        return flowExecutor.execute2Resp("test", "ctx").toString();
+    }
     @GetMapping("/flow/test1")
     public String testFlow1() {
-        return flowExecutor.execute2Resp("test", "ctx").toString();
+        return flowExecutor.execute2Resp("test1", "ctx").toString();
     }
 }

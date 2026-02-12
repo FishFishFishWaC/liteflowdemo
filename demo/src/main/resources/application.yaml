@@ -15,6 +15,6 @@ liteflow:
   #全局异步节点线程池大小，默认为64
   global-thread-pool-size: 64
   #全局异步节点线程池队列大小，默认为512
-  global-thread-pool-queue-size: 51
+  global-thread-pool-queue-size: 512
 
 

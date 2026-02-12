@@ -8,6 +8,6 @@ public class ComponentB extends NodeComponent {
 
     @Override
     public void process() {
-        System.out.println("执行节点B");
+        System.out.println("ComponentB....线程名称"+Thread.currentThread().getName());
     }
 }

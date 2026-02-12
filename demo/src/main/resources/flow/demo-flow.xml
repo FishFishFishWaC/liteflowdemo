@@ -18,4 +18,18 @@
             )
         )
     </chain>
+    <chain name="test1">
+        THEN(
+            Test0,
+            ITERATOR(Test2).parallel(true).DO(
+                THEN(
+                    Test1,
+                    ITERATOR(Test3).parallel(true).DO(
+                        IF(TestIf5,THEN(Test4,b)).ELSE(b)
+                    )
+                )
+
+            )
+        )
+    </chain>
 </flow>
